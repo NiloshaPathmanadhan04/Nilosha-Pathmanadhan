@@ -11,12 +11,12 @@
 
 
 🚀 Currently
- 📚 3rd Year BICT Student
- 💡 Working on my 3rd Year Project
- 🌱 Continuously learning and growing
+📚 3rd Year BICT Student
+💡 Working on my 3rd Year Project
+🌱 Continuously learning and growing
 
 
- 📫 Connect with Me
+📫 Connect with Me
 📧 Email: pathmanadhannilosha04@gmail.com
-  💼 LinkedIn: [Nilosha Pathmanadhan](https://www.linkedin.com/in/nilosha-pathmanadhan-4aa33b338)
- 📸 Instagram: [@niloshapathmanadhan](https://www.instagram.com/niloshapathmanadhan)
+💼 LinkedIn: [Nilosha Pathmanadhan](https://www.linkedin.com/in/nilosha-pathmanadhan-4aa33b338)
+📸 Instagram: [@niloshapathmanadhan](https://www.instagram.com/niloshapathmanadhan)
